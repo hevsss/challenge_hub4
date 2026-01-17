@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3658192480",
+    "project_id": "challengehub1-a0bab",
+    "storage_bucket": "challengehub1-a0bab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3658192480:android:cef79a06153374fc74d505",
+        "android_client_info": {
+          "package_name": "com.example.challenge_hub4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSEJT0WzTEYnhBGsAM0-WWQ2yx_JpcDMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
